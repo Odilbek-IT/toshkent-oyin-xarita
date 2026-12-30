@@ -1,0 +1,82 @@
+{
+ "hududlar": {
+  "qoraqalpogiston": {
+   "fayl": "qoraqalpogiston.pck",
+   "hajm": 53120384,
+   "sha256": "84ab5b3319cf3479856ec575ad3c18778776ee593f21ccb2d49696adc8aff409",
+   "versiya": 3
+  },
+  "andijon": {
+   "fayl": "andijon.pck",
+   "hajm": 42452556,
+   "sha256": "0d23821a385ee195311ac1518c1d346c01ee542a808d448eb51343d083a6edc5",
+   "versiya": 3
+  },
+  "buxoro": {
+   "fayl": "buxoro.pck",
+   "hajm": 43546376,
+   "sha256": "c0dc22efc8c65c5b32b0400a251ec45b481d189b94b252a76295274290d65678",
+   "versiya": 2
+  },
+  "fargona": {
+   "fayl": "fargona.pck",
+   "hajm": 38950220,
+   "sha256": "b92585f0ef74fcda4dd1f608e42fdf825c771c83147b7e0643c2dcfbcfec3b35",
+   "versiya": 3
+  },
+  "jizzax": {
+   "fayl": "jizzax.pck",
+   "hajm": 33593504,
+   "sha256": "280d96603773709984c35a72accc47cd1b74ef16b4beeff680f0c3e56c149be0",
+   "versiya": 3
+  },
+  "xorazm": {
+   "fayl": "xorazm.pck",
+   "hajm": 55250152,
+   "sha256": "e63b6b2e8e391ae67f22aa350c4d1ebb5ce4f4280d35c85c859c29fa91a7d915",
+   "versiya": 3
+  },
+  "namangan": {
+   "fayl": "namangan.pck",
+   "hajm": 46669816,
+   "sha256": "9bbf90f96794e7a5d206ddfc27fb7af2fd921bde24f14f4b5e995a6a8e98b4cf",
+   "versiya": 3
+  },
+  "navoiy": {
+   "fayl": "navoiy.pck",
+   "hajm": 53505436,
+   "sha256": "0a480de61506599c99591245110aa2faa8b40a4f59e0d3581db661af2a0a5ef5",
+   "versiya": 3
+  },
+  "qashqadaryo": {
+   "fayl": "qashqadaryo.pck",
+   "hajm": 42254824,
+   "sha256": "ea97795a501c62df68ea3baabcadfed4fbe801cdf21c7c7c46712b799c69c3dd",
+   "versiya": 3
+  },
+  "samarqand": {
+   "fayl": "samarqand.pck",
+   "hajm": 48982684,
+   "sha256": "750245a0b0616637564b2580af1247cbf5c16409e4b0da82881e1976460619c7",
+   "versiya": 2
+  },
+  "surxondaryo": {
+   "fayl": "surxondaryo.pck",
+   "hajm": 41941048,
+   "sha256": "ef95bfdc55c47537006ea0661f5ac0eb35b3b380a5c52f4143af57f9d653718f",
+   "versiya": 3
+  },
+  "sirdaryo": {
+   "fayl": "sirdaryo.pck",
+   "hajm": 25190776,
+   "sha256": "72699c8f4ec41ccfc971ca021f401cb75f0d82282fac16765a4291dabf8b7748",
+   "versiya": 3
+  },
+  "toshkent_viloyati": {
+   "fayl": "toshkent_viloyati.pck",
+   "hajm": 56739804,
+   "sha256": "e375f0d66970bf14c71bae91fc070e6c99035ddb59f4f2121cadb204a924736e",
+   "versiya": 3
+  }
+ }
+}
