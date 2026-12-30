@@ -2,81 +2,81 @@
  "hududlar": {
   "qoraqalpogiston": {
    "fayl": "qoraqalpogiston.pck",
-   "hajm": 53120384,
-   "sha256": "84ab5b3319cf3479856ec575ad3c18778776ee593f21ccb2d49696adc8aff409",
-   "versiya": 3
+   "hajm": 53138784,
+   "sha256": "df046abe195de5a95aa4720a68001b30c9ed6cc48e83e887409c0833664c8839",
+   "versiya": 4
   },
   "andijon": {
    "fayl": "andijon.pck",
-   "hajm": 42452556,
-   "sha256": "0d23821a385ee195311ac1518c1d346c01ee542a808d448eb51343d083a6edc5",
-   "versiya": 3
+   "hajm": 42474412,
+   "sha256": "d83c46c0b3a5e65401482a0de8a4d7080d768ff944abb3a1cf8d869075cfd4d5",
+   "versiya": 4
   },
   "buxoro": {
    "fayl": "buxoro.pck",
-   "hajm": 43546376,
-   "sha256": "c0dc22efc8c65c5b32b0400a251ec45b481d189b94b252a76295274290d65678",
-   "versiya": 2
+   "hajm": 43574408,
+   "sha256": "a6a9a7158d12a411f7520844efd76f4be9ff8a5b21b6466b58915f77fd9652f8",
+   "versiya": 3
   },
   "fargona": {
    "fayl": "fargona.pck",
-   "hajm": 38950220,
-   "sha256": "b92585f0ef74fcda4dd1f608e42fdf825c771c83147b7e0643c2dcfbcfec3b35",
-   "versiya": 3
+   "hajm": 38961580,
+   "sha256": "b369cc053c91d9bda694f8ea32f0aac3e003e340ffc8a6e1aa1ced562b577f3a",
+   "versiya": 4
   },
   "jizzax": {
    "fayl": "jizzax.pck",
-   "hajm": 33593504,
-   "sha256": "280d96603773709984c35a72accc47cd1b74ef16b4beeff680f0c3e56c149be0",
-   "versiya": 3
+   "hajm": 33614784,
+   "sha256": "270a0b163bcaff65ce3ed5cdbca19d459d2f331c422953f9c82636197f0a7ff0",
+   "versiya": 4
   },
   "xorazm": {
    "fayl": "xorazm.pck",
-   "hajm": 55250152,
-   "sha256": "e63b6b2e8e391ae67f22aa350c4d1ebb5ce4f4280d35c85c859c29fa91a7d915",
-   "versiya": 3
+   "hajm": 55263080,
+   "sha256": "fa5805102ce8b4df864efd0dd27114a222e4d3b42a7ba0cd99f00d0ca6931f92",
+   "versiya": 4
   },
   "namangan": {
    "fayl": "namangan.pck",
-   "hajm": 46669816,
-   "sha256": "9bbf90f96794e7a5d206ddfc27fb7af2fd921bde24f14f4b5e995a6a8e98b4cf",
-   "versiya": 3
+   "hajm": 46694264,
+   "sha256": "75f6ea9b7b833958cfd7a09cdc9baab005ce19c8392ca0b628ee041307789ae8",
+   "versiya": 4
   },
   "navoiy": {
    "fayl": "navoiy.pck",
-   "hajm": 53505436,
-   "sha256": "0a480de61506599c99591245110aa2faa8b40a4f59e0d3581db661af2a0a5ef5",
-   "versiya": 3
+   "hajm": 53511068,
+   "sha256": "41e018dfd5f83353f1a8444c1a43c73a0413f38c0e353406763a260c642b104b",
+   "versiya": 4
   },
   "qashqadaryo": {
    "fayl": "qashqadaryo.pck",
-   "hajm": 42254824,
-   "sha256": "ea97795a501c62df68ea3baabcadfed4fbe801cdf21c7c7c46712b799c69c3dd",
-   "versiya": 3
+   "hajm": 42279688,
+   "sha256": "655386f1e8fb1b56515609c11fbdd4416b0b139d2fbc82ad9007058bcdff2fdf",
+   "versiya": 4
   },
   "samarqand": {
    "fayl": "samarqand.pck",
-   "hajm": 48982684,
-   "sha256": "750245a0b0616637564b2580af1247cbf5c16409e4b0da82881e1976460619c7",
-   "versiya": 2
+   "hajm": 49012924,
+   "sha256": "11b597f7dc7fa847c2a08737031954dec7897bfc28fb493d0d81635bfbcdbfc5",
+   "versiya": 3
   },
   "surxondaryo": {
    "fayl": "surxondaryo.pck",
-   "hajm": 41941048,
-   "sha256": "ef95bfdc55c47537006ea0661f5ac0eb35b3b380a5c52f4143af57f9d653718f",
-   "versiya": 3
+   "hajm": 41959544,
+   "sha256": "c1ead686cecbdd6e50551715724ed0112b907bd2c131301a0d000fb15b21fd92",
+   "versiya": 4
   },
   "sirdaryo": {
    "fayl": "sirdaryo.pck",
-   "hajm": 25190776,
-   "sha256": "72699c8f4ec41ccfc971ca021f401cb75f0d82282fac16765a4291dabf8b7748",
-   "versiya": 3
+   "hajm": 25206616,
+   "sha256": "e253eba1c66da13cb00f824ddd2028d90fabbe659b0c0223afd0f7ac5bb04c35",
+   "versiya": 4
   },
   "toshkent_viloyati": {
    "fayl": "toshkent_viloyati.pck",
-   "hajm": 56739804,
-   "sha256": "e375f0d66970bf14c71bae91fc070e6c99035ddb59f4f2121cadb204a924736e",
-   "versiya": 3
+   "hajm": 56894332,
+   "sha256": "8146270e4c11f4dfa37e63676aa6c2424cf04043a63c20b18ad0a68e01a84360",
+   "versiya": 4
   }
  }
 }
